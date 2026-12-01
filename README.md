@@ -7,7 +7,7 @@
 
 <img align="right" alt="GitHub Background GIF" src="./GitHubBackground.gif" width="350" />
 
-<h2 align="left">Digital Electronics M.Sc. Student | FPGA &amp; Embedded Systems</h2>
+<h3 align="left">Digital Electronics M.Sc. Student | FPGA &amp; Embedded Systems</h3>
 
 🎓 B.Sc. in Electronic Engineering &amp; M.Sc. Student in **Digital Electronics** at **Shahid Bahonar University of Kerman**.<br/>
 
